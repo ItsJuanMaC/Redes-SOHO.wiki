@@ -43,6 +43,32 @@ Switch DMZ
 Web Server
 ```
 
+## Sustentacion Deciciones Tomadas
+### ¿Por qué no conectamos todos los dispositivos a una sola red?
+Porque perderíamos la segmentación lógica.
+### ¿Por qué utilizamos subinterfaces en R_SOHO?
+Porque tenemos un único enlace físico entre el switch y R_SOHO, pero necesitamos que el router pueda trabajar con varias VLAN.
+### ¿Qué significa encapsulation dot1Q 35?
+Indica que la subinterfaz utiliza IEEE 802.1Q y está asociada con la VLAN 35.
+### ¿Por qué los enlaces entre switches utilizan trunk?
+Porque un enlace trunk puede transportar varias VLAN simultáneamente.
+### ¿Por qué usamos VLAN 99 como VLAN de administración?
+Porque permite separar el tráfico de administración de los usuarios finales.
+### ¿Por qué utilizamos DHCP?
+Porque DHCP permite asignar automáticamente parámetros IPv4 a los clientes.
+### ¿Qué problema evita DHCP?
+Evita errores de configuración manual
+### ¿Por qué necesitamos OSPF?
+Porque tenemos varios routers interconectados
+### ¿Qué diferencia existe entre una ruta conectada y una ruta OSPF?
+¿Qué diferencia existe entre una ruta conectada y una ruta OSPF?
+### ¿Por qué necesitamos NAT?
+NAT permite traducir direcciones privadas internas a una dirección que pueda utilizarse hacia la infraestructura externa.
+### ¿Qué función cumple el LAP?
+Es el punto de acceso inalámbrico que proporciona conectividad Wi-Fi y trabaja bajo la administración del WLC.
+### ¿Cómo se relaciona una WLAN con una VLAN?
+La WLAN proporciona la red inalámbrica/SSID que utiliza el usuario.
+
 
 ## Documentación
 1. [Introduccion](https://github.com/ItsJuanMaC/Redes-SOHO/wiki/1.Introduccion)
