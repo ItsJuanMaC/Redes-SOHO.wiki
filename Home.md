@@ -21,6 +21,28 @@ Diseñar, configurar y verificar una red SOHO en Cisco Packet Tracer utilizando 
 * LAP1, asociado al WLC.
 * Switches Cisco 2960, utilizados para la segmentación mediante VLAN y enlaces troncales.
 
+## Flujo de comunicación
+
+```text
+Usuario
+↓
+Switch
+↓
+VLAN correspondiente
+↓
+Gateway / Router SOHO
+↓
+OSPF/EIGRP
+↓
+Red WAN
+↓
+Router Servers
+↓
+Switch DMZ
+↓
+Web Server
+```
+
 
 ## Documentación
 1. [Introduccion](https://github.com/ItsJuanMaC/Redes-SOHO/wiki/1.Introduccion)
