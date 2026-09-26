@@ -15,9 +15,9 @@ Diseñar, configurar y verificar una red SOHO en Cisco Packet Tracer utilizando 
 * Red WAN, formada por los routers ISP BOG, ISP TX e ISP NET.
 * Router Servers, encargado de conectar la WAN con la red de servidores.
 * Red de servidores/DMZ `172.16.50.0/24`
-* Servidor Web, 172.16.50.10.
-* Servidor DNS, 172.16.50.11.
-* WLC1, con dirección 172.16.99.2.
+* Servidor Web, `172.16.50.10`.
+* Servidor DNS, `172.16.50.11`.
+* WLC1, con dirección `172.16.99.2`.
 * LAP1, asociado al WLC.
 * Switches Cisco 2960, utilizados para la segmentación mediante VLAN y enlaces troncales.
 
